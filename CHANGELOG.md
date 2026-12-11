@@ -1,5 +1,10 @@
 # Mudanças
 
+## 0.5.6 (2026-12-11)
+
+- Atualizações assinadas: o app só instala versão com assinatura válida do autor.
+- Presença e "digitando" ignoram sinais que não batem com a conta, e "digitando" de quem você bloqueou.
+
 ## 0.5.5 (2026-12-11)
 
 - Login pela conta Lunyx direto na tela de entrada; a conta local de cada PC acabou.
