@@ -23,7 +23,7 @@ Depois de instalado, o próprio app avisa quando sai versão nova e se atualiza 
 
 Para usar a parte online é preciso criar uma conta no próprio app, com e-mail e senha. O
 e-mail de confirmação leva para
-[deimendestroit.github.io/lunyx-auth](https://deimendestroit.github.io/lunyx-auth/).
+[ronaldpaiva-dev.github.io/lunyx-auth](https://ronaldpaiva-dev.github.io/lunyx-auth/).
 
 ## Problemas
 
