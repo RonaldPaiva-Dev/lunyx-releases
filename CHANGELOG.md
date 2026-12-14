@@ -1,5 +1,10 @@
 # Mudanças
 
+## 0.6.4 (2026-12-14)
+
+- Corrigido: o Iniciar não abria o Roblox quando havia um Roblox sem janela rodando em segundo plano.
+- O botão Iniciar continua disponível depois de conectar à API, para abrir o Roblox de novo.
+
 ## 0.6.3 (2026-12-14)
 
 - Ao conectar, aparece só o aviso do Lunyx, no lugar do aviso da WeAreDevs.
