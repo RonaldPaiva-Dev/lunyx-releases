@@ -1,5 +1,9 @@
 # Mudanças
 
+## 0.6.2 (2026-12-14)
+
+- O botão Inicializar agora se chama Iniciar.
+
 ## 0.6.1 (2026-12-14)
 
 - O botão Inicializar abre o Roblox instalado no PC: a versão da Microsoft Store ou a baixada pelo site,
