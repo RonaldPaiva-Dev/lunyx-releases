@@ -15,7 +15,6 @@
 
 ## 0.6.3 (2026-12-14)
 
-- Ao conectar, aparece só o aviso do Lunyx, no lugar do aviso da WeAreDevs.
 - O aviso usa o ícone atual do Lunyx (o mesmo do exe).
 
 ## 0.6.2 (2026-12-14)
