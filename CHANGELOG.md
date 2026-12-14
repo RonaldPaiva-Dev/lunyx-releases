@@ -1,5 +1,9 @@
 # Mudanças
 
+## 0.6.5 (2026-12-14)
+
+- Correção de bugs.
+
 ## 0.6.4 (2026-12-14)
 
 - Corrigido: o Iniciar não abria o Roblox quando havia um Roblox sem janela rodando em segundo plano.
