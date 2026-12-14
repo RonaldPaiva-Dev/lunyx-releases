@@ -1,5 +1,31 @@
 # Mudanças
 
+## 0.6.1 (2026-12-14)
+
+- O botão Inicializar abre o Roblox instalado no PC: a versão da Microsoft Store ou a baixada pelo site,
+  lembrando a que você conectou por último. Se o Roblox já estiver aberto, usa esse.
+
+## 0.6.0 (2026-12-14)
+
+- Ao conectar, o Lunyx mostra no jogo o próprio aviso, com o logo, o título Lunyx e o GitHub do autor.
+- O registro do Lunyx diz quando a API confirmou a conexão de verdade.
+
+## 0.5.9 (2026-12-13)
+
+- Opção Leitor de tela nas configurações (desligada por padrão), com suporte a NVDA e Narrador.
+- Anexos do fórum só abrem direto no Windows quando são imagens.
+- Janelas de publicar texto, guia e tema cabem em telas menores.
+- Botão Usar imagem do PC também na capa tipográfica de textos e guias.
+- Acentos corrigidos nas mensagens do app.
+
+## 0.5.8 (2026-12-12)
+
+- O botão Seguir mostra Seguindo para quem você já segue, em Amigos e nas outras listas.
+
+## 0.5.7 (2026-12-11)
+
+- Chat global: o painel Membros mostra uma seção OFFLINE com todas as contas do Lunyx.
+
 ## 0.5.6 (2026-12-11)
 
 - Atualizações assinadas: o app só instala versão com assinatura válida do autor.
