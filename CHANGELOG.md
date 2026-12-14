@@ -1,5 +1,9 @@
 # Mudanças
 
+## 0.6.6 (2026-12-14)
+
+- Correção de bugs.
+
 ## 0.6.5 (2026-12-14)
 
 - Correção de bugs.
