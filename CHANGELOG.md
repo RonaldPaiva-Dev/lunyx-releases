@@ -1,5 +1,10 @@
 # Mudanças
 
+## 0.6.7 (2026-12-19)
+
+- GIFs agora ficam animados no PC, como no Android: no feed, nos stories, no fórum, nas fotos de perfil
+  (chat e mensagens) e nas imagens dos textos.
+
 ## 0.6.6 (2026-12-14)
 
 - Correção de bugs.
