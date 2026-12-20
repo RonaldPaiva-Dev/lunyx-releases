@@ -1,5 +1,10 @@
 # Mudanças
 
+
+## 0.6.8 (2026-12-20)
+
+- Vídeos do feed agora mostram uma prévia: um quadro tirado de um trecho do vídeo, em vez do bloco preto.
+  É leve: cada vídeo gera a prévia uma vez só e ela fica guardada no PC.
 ## 0.6.7 (2026-12-19)
 
 - GIFs agora ficam animados no PC, como no Android: no feed, nos stories, no fórum, nas fotos de perfil
